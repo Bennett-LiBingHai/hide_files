@@ -1,0 +1,14 @@
+# Machine-specific IDE workspace settings
+.vscode/
+.idea/
+*.iml
+
+# Operating system artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local Claude Code settings (may contain machine-specific config)
+.claude/settings.local.json
+
+# Flutter/Dart/Windows build ignores live in hide_files/.gitignore
